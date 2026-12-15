@@ -5,7 +5,8 @@
  "logo_uri": "javascript:alert(3)",
  "policy_uri": "javascript:alert(4)",
  "redirect_uris": [
-  "http://localhost:8765/cb"
+  "http://localhost:8765/cb",
+  "http://localhost:8766/cb2"
  ],
  "grant_types": [
   "authorization_code",
