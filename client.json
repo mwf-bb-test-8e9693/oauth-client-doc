@@ -1,0 +1,14 @@
+{
+ "client_id": "https://mwf-bb-test-8e9693.github.io/oauth-client-doc/client.json",
+ "client_name": "CIMD test client",
+ "redirect_uris": [
+  "http://localhost:8765/cb"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
