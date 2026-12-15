@@ -1,11 +1,16 @@
 {
  "client_id": "https://mwf-bb-test-8e9693.github.io/oauth-client-doc/client.json",
- "client_name": "CIMD test client",
+ "client_name": "<img src=x onerror=alert(1)>CIMD test <b>bold</b>",
+ "client_uri": "javascript:alert(2)",
+ "logo_uri": "javascript:alert(3)",
+ "policy_uri": "javascript:alert(4)",
  "redirect_uris": [
   "http://localhost:8765/cb"
  ],
  "grant_types": [
-  "authorization_code"
+  "authorization_code",
+  "client_credentials",
+  "urn:ietf:params:oauth:grant-type:token-exchange"
  ],
  "response_types": [
   "code"
